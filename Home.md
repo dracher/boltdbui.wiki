@@ -1,0 +1,1 @@
+[Example Database contains aqi data](http://o86u18lvr.bkt.clouddn.com/boltdbui/aqidata.boltdb)
